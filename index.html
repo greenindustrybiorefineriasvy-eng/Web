@@ -1,417 +1,281 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Green Industry Biorrefinerías Residuo Cero | Yaracuy, Venezuela</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Industry Ecoplast | Bioplásticos 100% Biodegradables y Compostables</title>
   <style>
+    :root {
+      --primary: #1b5e20;
+      --primary-light: #2e7d32;
+      --accent: #e8f5e9;
+      --dark: #111827;
+      --text: #374151;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --bg-alt: #f9fafb;
+    }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #faf8f2;
-      color: #1a202c;
-      line-height: 1.6;
-      font-size: 16px;
-    }
-    header {
+      color: var(--text);
       background-color: #ffffff;
-      border-bottom: 2px solid #1b4332;
-      padding: 14px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      line-height: 1.6;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 100;
     }
-    .brand { font-weight: 800; color: #1b4332; font-size: 1.05rem; line-height: 1.2; }
-    .brand span { display: block; font-size: 0.78rem; font-weight: 600; color: #2e7d32; }
-    .btn-nav {
-      background-color: #1b4332;
-      color: #ffffff;
-      text-decoration: none;
-      padding: 9px 18px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.9rem;
-    }
-    .welcome {
-      background-color: #faf8f2;
-      padding: 36px 5% 44px 5%;
-      text-align: center;
-      border-bottom: 3px solid #1b4332;
-    }
-    .badge-welcome {
-      display: inline-block;
-      background-color: #e8f5e9;
-      color: #1b4332;
-      font-weight: 700;
-      font-size: 0.82rem;
-      padding: 6px 16px;
-      border-radius: 20px;
-      margin-bottom: 18px;
-      border: 1px solid #2e7d32;
-    }
-    .logo-box { max-width: 440px; margin: 0 auto 22px auto; }
-    .logo-box img { width: 100%; height: auto; border-radius: 12px; display: block; }
-    .welcome h1 {
-      color: #1b4332;
-      font-size: 1.7rem;
-      line-height: 1.25;
-      max-width: 760px;
-      margin: 0 auto 14px auto;
-      font-weight: 800;
-    }
-    .welcome p {
-      color: #1f2937;
-      font-size: 1.05rem;
-      max-width: 680px;
-      margin: 0 auto 24px auto;
-    }
-    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-    .btn-primary {
-      background-color: #1b4332;
-      color: #ffffff;
-      text-decoration: none;
-      padding: 13px 22px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-    .btn-secondary {
-      background-color: #ffffff;
-      color: #1b4332;
-      text-decoration: none;
-      padding: 13px 22px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      border: 2px solid #1b4332;
-    }
-    section { padding: 48px 5%; max-width: 1040px; margin: 0 auto; }
-    .bg-alt { background-color: #f3efe4; border-top: 1px solid #e2dccb; border-bottom: 1px solid #e2dccb; }
-    .section-tag {
-      display: inline-block;
-      color: #2e7d32;
-      font-weight: 800;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      margin-bottom: 6px;
-    }
-    h2 { color: #1b4332; font-size: 1.6rem; line-height: 1.25; margin-bottom: 10px; font-weight: 800; }
-    .sub { color: #374151; font-size: 1.02rem; margin-bottom: 26px; }
-    .alert {
-      background-color: #e8f5e9;
-      border-left: 5px solid #1b4332;
-      padding: 14px 18px;
-      border-radius: 8px;
-      margin-bottom: 28px;
-      font-size: 0.95rem;
-      color: #143626;
-    }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .card {
-      background-color: #ffffff;
-      border: 1px solid #dcd6c4;
-      border-radius: 12px;
-      padding: 22px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
-    }
-    .card h3 { color: #1b4332; font-size: 1.15rem; margin-bottom: 10px; font-weight: 800; }
-    .card p { color: #1f2937; font-size: 0.98rem; margin-bottom: 10px; }
-    .card p:last-child { margin-bottom: 0; }
-    .tech-specs {
-      background-color: #faf8f2;
-      border-left: 4px solid #2e7d32;
-      padding: 10px 12px;
-      margin: 12px 0;
-      font-size: 0.92rem;
-      border-radius: 0 6px 6px 0;
-    }
-    .tech-ref {
-      font-size: 0.85rem;
-      color: #4b5563;
-      border-top: 1px solid #e5e7eb;
-      padding-top: 10px;
-      margin-top: 10px;
-    }
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 24px; }
-    .stat-box {
-      background-color: #1b4332;
-      color: #ffffff;
-      padding: 20px;
-      border-radius: 12px;
-      text-align: center;
-    }
-    .stat-num { font-size: 1.45rem; font-weight: 800; color: #a7f3d0; display: block; margin-bottom: 4px; }
-    .stat-label { font-size: 0.9rem; color: #f0fdf4; }
-    .fin-box {
-      background-color: #ffffff;
-      border: 2px solid #1b4332;
-      padding: 18px;
-      border-radius: 12px;
-      text-align: center;
-    }
-    .fin-num { font-size: 1.4rem; font-weight: 800; color: #1b4332; display: block; margin-bottom: 4px; }
-    .fin-label { font-size: 0.88rem; color: #374151; font-weight: 600; }
-    .founder-card {
-      background-color: #ffffff;
-      border: 2px solid #1b4332;
-      border-radius: 14px;
-      padding: 26px;
+    .nav {
       display: flex;
-      flex-wrap: wrap;
-      gap: 22px;
+      justify-content: space-between;
       align-items: center;
+      padding: 12px 0;
+      gap: 12px;
+      flex-wrap: wrap;
     }
-    .avatar {
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .brand img { height: 42px; width: auto; object-fit: contain; }
+    .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; color: var(--text); font-size: 0.9rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--primary); }
+    .btn-nav {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+    }
+    .hero {
+      padding: 48px 0 56px;
+      text-align: center;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-logo { max-width: 240px; width: 100%; height: auto; margin: 0 auto 20px; display: block; }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.65rem);
+      color: var(--dark);
+      line-height: 1.2;
+      max-width: 860px;
+      margin: 0 auto 18px;
+      font-weight: 800;
+    }
+    .hero-desc { font-size: 1.08rem; color: var(--text); max-width: 820px; margin: 0 auto 28px; }
+    .hero-actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 14px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+    .btn-primary:hover { background: var(--primary-light); }
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--dark);
+      border: 1.5px solid var(--border);
+      padding: 14px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+    .btn-secondary:hover { border-color: var(--primary); color: var(--primary); }
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .metric-box { background: var(--bg-alt); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    .metric-val { font-size: 1.45rem; font-weight: 800; color: var(--primary); display: block; }
+    .metric-label { font-size: 0.88rem; color: var(--muted); }
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    .bg-alt { background: var(--bg-alt); }
+    .section-tag {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 8px;
+    }
+    h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--dark); line-height: 1.25; margin-bottom: 16px; font-weight: 800; }
+    .section-lead { font-size: 1.05rem; color: var(--text); max-width: 820px; margin-bottom: 36px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .card { background: #ffffff; border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+    .card h3 { color: var(--dark); font-size: 1.15rem; margin-bottom: 10px; font-weight: 700; }
+    .card p { font-size: 0.96rem; color: var(--text); }
+    .tech-note {
+      margin-top: 14px;
+      padding: 10px 12px;
+      background: var(--bg-alt);
+      border-left: 3px solid var(--primary);
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .spec-list { list-style: none; margin-top: 14px; }
+    .spec-list li { padding: 7px 0; border-top: 1px solid var(--border); font-size: 0.92rem; }
+    .founder-card {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .founder-img {
       width: 110px;
       height: 110px;
       border-radius: 50%;
       object-fit: cover;
-      border: 3px solid #1b4332;
+      border: 3px solid var(--primary);
+      background: var(--accent);
     }
-    .founder-info { flex: 1; min-width: 240px; }
-    .contact-box {
-      background-color: #1b4332;
-      color: #ffffff;
-      padding: 36px 24px;
-      border-radius: 14px;
-      text-align: center;
-      margin-top: 28px;
-    }
-    .contact-box h2 { color: #ffffff; margin-bottom: 12px; }
-    .contact-box p { color: #e6f4ea; max-width: 650px; margin: 0 auto 22px auto; }
-    .btn-email {
-      display: inline-block;
-      background-color: #48a868;
-      color: #ffffff;
-      text-decoration: none;
-      padding: 14px 26px;
-      border-radius: 8px;
-      font-weight: 800;
-      font-size: 1rem;
-    }
-    footer {
-      background-color: #143626;
-      color: #d1fae5;
-      text-align: center;
-      padding: 24px 5%;
-      font-size: 0.88rem;
-    }
+    .cta-box { background: var(--primary); color: #ffffff; border-radius: 14px; padding: 40px 28px; text-align: center; }
+    .cta-box h2 { color: #ffffff; }
+    .cta-box p { color: #e8f5e9; max-width: 720px; margin: 0 auto 24px; }
+    .cta-buttons { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn-white { background: #ffffff; color: var(--primary); padding: 14px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .btn-outline-white { border: 1.5px solid #ffffff; color: #ffffff; padding: 14px 24px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    footer { padding: 28px 0; text-align: center; font-size: 0.88rem; color: var(--muted); background: #ffffff; }
   </style>
 </head>
 <body>
-
   <header>
-    <div class="brand">GREEN INDUSTRY<span>Biorrefinerías Residuo Cero</span></div>
-    <a href="#contacto" class="btn-nav">Conectar</a>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <img src="image_9159856f.jpg" alt="Green Industry Ecoplast" />
+        <span>Green Industry Ecoplast</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#problema">El Problema</a>
+        <a href="#solucion">Solución</a>
+        <a href="#oportunidad">Oportunidad</a>
+        <a href="#fichas">Fichas Técnicas</a>
+        <a href="#fundador">Fundador</a>
+        <a href="#conectar" class="btn-nav">Conectar</a>
+      </nav>
+    </div>
   </header>
-
-  <div class="welcome">
-    <span class="badge-welcome">BIENVENIDO A GREEN INDUSTRY BIORREFINERÍAS</span>
-    <div class="logo-box">
-      <img src="image_3126129f.jpg" alt="Logotipo Green Industry Biorrefinerías">
-    </div>
-    <h1>Proyecto en fase de idea para crear la primera biorrefinería residuo cero de aguacate en Venezuela</h1>
-    <p>Iniciativa agroindustrial B2B diseñada en <strong>San Felipe, Yaracuy</strong> para transformar el aguacate de descarte en <strong>aceite puro</strong>, <strong>pellets compuestos de bioplástico</strong> y <strong>base para alimento animal (ABA)</strong>.</p>
-    <div class="hero-btns">
-      <a href="#fichas" class="btn-primary">Ver Fichas Técnicas</a>
-      <a href="#finanzas" class="btn-secondary">Modelo Financiero</a>
-    </div>
-  </div>
-    <section>
-    <div class="alert">
-      <strong>Transparencia de Etapa (Fase de Idea):</strong> Esta iniciativa se encuentra en etapa conceptual y de estructuración técnica. Busco integrar socios cofundadores e inversores para auditar la ingeniería y ejecutar las pruebas industriales antes de la inversión mayor de planta.
-    </div>
-
-    <span class="section-tag">El Problema y la Urgencia</span>
-    <h2>Una crisis global de sostenibilidad frente a miles de toneladas perdidas en el campo</h2>
-    <p class="sub">Mientras el mundo exige empaques biodegradables e insumos naturales, en el campo venezolano se desperdicia una materia prima de altísimo valor industrial.</p>
-
-    <div class="grid">
-      <div class="card">
-        <h3>1. Déficit Mundial y Latinoamericano (99,5% sin cubrir)</h3>
-        <p>Las leyes ambientales obligatorias en Europa y EE. UU. dispararon la demanda de bioplásticos, pero toda la capacidad instalada del mundo cubre apenas el <strong>0,5%</strong> (dejando un <strong>99,5% de demanda insatisfecha</strong>). En Latinoamérica, mercados como <strong>Brasil, México, Argentina, Colombia y Chile</strong> lideran las prohibiciones al plástico convencional sin suficiente oferta local.</p>
+  <section class="hero">
+    <div class="container">
+      <img src="image_9159856f.jpg" alt="Logotipo Green Industry Ecoplast" class="hero-logo" />
+      <span class="badge">Iniciativa Agroindustrial Residuo Cero · Yaracuy, Venezuela · Fase de Idea</span>
+      <h1>Transformamos 7.000 toneladas de aguacate de descarte en bioplásticos 100% biodegradables y compostables.</h1>
+      <p class="hero-desc">
+        <strong>Green Industry Ecoplast</strong> es una iniciativa agroindustrial residuo cero en fase de idea, diseñada para operar en el estado Yaracuy, Venezuela, dedicada a producir <strong>pellets compuestos de bioplástico</strong> para bolsas, empaques y artículos de un solo uso <strong>100% biodegradables y compostables</strong>, junto con <strong>base para alimento animal (ABA)</strong>, a partir del mismo descarte agrícola que hoy se bota a la basura en el mayor estado productor de aguacate del país.
+      </p>
+      <div class="hero-actions">
+        <a href="#conectar" class="btn-primary">Solicitar Reunión / Ser Cofundador</a>
+        <a href="#fichas" class="btn-secondary">Ver Fichas Técnicas</a>
       </div>
-
-      <div class="card">
-        <h3>2. Cero Infraestructura en Venezuela</h3>
-        <p>En Venezuela <strong>no existe ninguna planta o biorrefinería</strong> de este modelo. Las industrias agroalimentaria, farmacéutica, cosmética y plástica están obligadas a la costosa <strong>autoimportación</strong>, asumiendo sobrecostos en divisas, aranceles y retrasos aduaneros para obtener aceites naturales y pellets biodegradables.</p>
+      <div class="metrics-bar">
+        <div class="metric-box">
+          <span class="metric-val">100%</span>
+          <span class="metric-label">Biodegradable y Compostable (Bolsas, empaques y un solo uso)</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val">7.000 Ton/año</span>
+          <span class="metric-label">Aguacate de descarte rescatado directo en campo</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val">Residuo Cero</span>
+          <span class="metric-label">Aprovechamiento integral: Pellets + Base ABA</span>
+        </div>
       </div>
-
-      <div class="card">
-        <h3>3. 7.000 Toneladas a la Basura en Yaracuy</h3>
-        <p><strong>Yaracuy es el primer estado productor de aguacate de Venezuela</strong> (aportando más del 52% de la cosecha nacional, con unas <strong>40.000 toneladas anuales</strong>). Durante la zafra se descartan <strong>7.000 toneladas al año</strong> por manchas o calibres fuera de estándar comercial, terminando en la basura, causando pérdidas al agricultor y focos de contaminación orgánica.</p>
+    </div>
+  </section>
+  <!-- MÓDULO 2: EL PROBLEMA Y LA ESCALABILIDAD -->
+  <section id="problema" class="bg-alt">
+    <div class="container">
+      <span class="section-tag">El Problema y la Escalabilidad</span>
+      <h2>Miles de toneladas de aguacate de descarte frente a una industria obligada a importar.</h2>
+      <p class="section-lead">
+        En el estado Yaracuy, Venezuela, se descartan anualmente unas 7.000 toneladas de aguacate, una materia prima estratégica que puede transformarse en bioplásticos para sustituir importaciones y atender la exigencia global de materiales sostenibles.
+      </p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>1. 7.000 Toneladas de Descarte en Yaracuy</h3>
+          <p>Yaracuy es un polo productor de aguacate con alto volumen de descarte anual ideal para impulsar un modelo circular.</p>
+        </div>
+        <div class="card">
+          <h3>2. Sustitución de Importaciones</h3>
+          <p>La falta de producción local de pellets de bioplástico obliga a importar resinas con sobrecostos en divisas.</p>
+        </div>
+        <div class="card">
+          <h3>3. Demanda Global Excedida</h3>
+          <p>Las restricciones al plástico convencional en el mundo contrastan con una oferta de bioplásticos aún incipiente.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <div class="bg-alt">
-    <section>
-      <span class="section-tag">Propuesta de Valor y Ventaja Competitiva</span>
-      <h2>Mi Solución y Por Qué Elegirme desde el Origen</h2>
-      <p class="sub">Conectamos el rescate directo en la finca con las exigencias técnicas de la industria moderna.</p>
-
-      <div class="grid">
-        <div class="card">
-          <h3>Mi Propuesta: Biorrefinería en el Origen</h3>
-          <p>Busco diseñar y operar un <strong>centro de acopio y transformación directa en San Felipe, Yaracuy</strong>, rescatando el descarte agrícola de la zona para producir insumos listos para extrusión y refinación, sustituyendo importaciones en Venezuela y exportando excedentes para atraer divisas.</p>
-        </div>
-
-        <div class="card">
-          <h3>Por Qué Me Elegirán los Productores</h3>
-          <p>Soy <strong>pequeño productor local de aguacate</strong>. Conozco la frustración de perder cosecha en el campo y hablo su mismo idioma. Busco asegurarles la <strong>compra directa y justa de todo su descarte en el mismo sitio</strong>, eliminando intermediarios y evitando pérdidas económicas y ambientales.</p>
-        </div>
-
-        <div class="card">
-          <h3>Por Qué Me Elegirán la Industria y Socios</h3>
-          <p>Soy <strong>promotor industrial y auditor de control de calidad</strong>. Garantizo acceso directo a la materia prima en origen —respaldada por el sello oficial de <strong>Indicación Geográfica Protegida (IGP) Aguacate de Yaracuy</strong>— y mesas técnicas para adaptar nuestros pellets bajo referentes como <strong>NBF Colombia</strong> y <strong>Biofase México</strong>.</p>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <section>
-    <span class="section-tag">Tamaño de la Oportunidad</span>
-    <h2>Potencial anual rescatando las 7.000 toneladas perdidas en Yaracuy</h2>
-    <p class="sub">Cálculo comercial basado en extracciones mínimas certificadas por protocolos públicos (CIEPE, INIA y UCV) y precios conservadores frente a la importación.</p>
-
-    <div class="stats-grid">
-      <div class="stat-box">
-        <span class="stat-num">560.000 L</span>
-        <span class="stat-label">Aceite Puro de Aguacate (8% mín. a $5,50/L)</span>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">1.373.190 kg</span>
-        <span class="stat-label">Pellets de Bioplástico (Rígidos y Flexibles a $2,50/kg)</span>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">6.014.750 kg</span>
-        <span class="stat-label">Base para Alimento Animal ABA (85,925% a $0,20/kg)</span>
-      </div>
-      <div class="stat-box">
-        <span class="stat-num">$7.715.925</span>
-        <span class="stat-label">Valor Comercial Anual Rescatado del Campo</span>
-      </div>
-    </div>
-        </section>
-          <div class="bg-alt" id="fichas">
-    <section>
-      <span class="section-tag">Dossier de Fichas Técnicas</span>
-      <h2>Productos Residuo Cero (Data Pública y Protocolos Abiertos)</h2>
-      <p class="sub">Especificaciones técnicas proyectadas a partir de aguacate Choquette de descarte en Yaracuy.</p>
-
-      <div class="grid">
-        <div class="card">
-          <h3>1. Aceite Crudo Virgen (Grado Industrial / Cosmético)</h3>
-          <p>Lípido vegetal sin refinar extraído por centrifugación mecánica de pulpa madurada, conservando vitaminas A, D, E y fitoesteroles nativos.</p>
-          <div class="tech-specs">
-            <strong>Extracción:</strong> Piso 8,0% (80 L/Ton) · Techo 13,0% fresco / 53,0% base seca.<br>
-            <strong>Acidez Libre:</strong> 1,5% – 2,0% (Ácido Oleico).
-          </div>
-          <div class="tech-ref">
-            <strong>Respaldo Público:</strong> SAPI (Res. N° 778, Pliego IGP Aguacate de Yaracuy), INIA (Agronomía Tropical), Fundación CIEPE y UCV (Ciencia de Alimentos).
-          </div>
-        </div>
-
-        <div class="card">
-          <h3>2. Aceite Neutro Refinado RBD (Grado Alimentario)</h3>
-          <p>Lípido purificado mediante refinación alcalina para neutralizar acidez libre, olores volátiles y pigmentos, ideal para uso culinario y farmacéutico.</p>
-          <div class="tech-specs">
-            <strong>Punto de Humo:</strong> 271 °C (520 °F) — Alta estabilidad térmica.<br>
-            <strong>Acidez Libre:</strong> ≤ 0,1% (Ácido Oleico).
-          </div>
-          <div class="tech-ref">
-            <strong>Respaldo Público:</strong> INIA (Repositorio SIAN), Fundación CIEPE (Protocolos Agroindustriales Abiertos) y UCV (Tecnología de Alimentos).
-          </div>
-        </div>
-
-        <div class="card">
-          <h3>3. Pellets Compuestos de Bioplástico (Grado Extrusión)</h3>
-          <p>Gránulos biopoliméricos listos para moldear, formulados con almidón de semilla de aguacate (30%–32%), glicerina y matrices biodegradables.</p>
-          <div class="tech-specs">
-            <strong>Conversión:</strong> 196,17 kg pellets/Ton (101,25 kg rígidos / 94,92 kg flexibles).<br>
-            <strong>Biodegradación:</strong> ≤ 180 días en suelo compostable · Ventana: 140–185 °C.
-          </div>
-          <div class="tech-ref">
-            <strong>Respaldo Público:</strong> ULA (Revista Avances en Química), Grupo B5IDA - USB (Dr. Marcos Sabino, Premio Lorenzo Mendoza Fleury 2026), CIEPE y UCV.
-          </div>
-        </div>
-
-        <div class="card">
-          <h3>4. Base para Alimento Animal (ABA) — Residuo Cero</h3>
-          <p>Biomasa vegetal estabilizada mediante secado térmico a partir de pulpa desengrasada, cáscara y fibra residual para nutrición animal.</p>
-          <div class="tech-specs">
-            <strong>Balance de Masa:</strong> 85,925% remanente (859,25 kg/Ton) · Techo 86,50%.<br>
-            <strong>Destino:</strong> Base energética y fibrosa para plantas formuladoras de ABA.
-          </div>
-          <div class="tech-ref">
-            <strong>Respaldo Público:</strong> Fundación CIEPE (Balances de Masa Agroindustriales), INIA y UCV (Agronomía y Nutrición Animal).
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <section id="finanzas">
-    <span class="section-tag">Viabilidad Financiera (Simulación bajo Estrés)</span>
-    <h2>Números Conservadores con Extracciones Mínimas</h2>
-    <p class="sub">Ejercicio financiero modelado bajo un CAPEX simulado de $650.000,00 USD, con ingreso bruto de $1.102,28/Ton, costo variable de $580,83/Ton y costo fijo operativo de $24.900,00/mes (35 empleos directos).</p>
-
-    <div class="stats-grid">
-      <div class="fin-box">
-        <span class="fin-num">$650.000</span>
-        <span class="fin-label">CAPEX Simulado (Incluye fondo operativo inicial)</span>
-      </div>
-      <div class="fin-box">
-        <span class="fin-num">47,31%</span>
-        <span class="fin-label">Margen Bruto ($521,45 USD por Tonelada)</span>
-      </div>
-      <div class="fin-box">
-        <span class="fin-num">47,75 Ton/mes</span>
-        <span class="fin-label">Punto de Equilibrio Operativo</span>
-      </div>
-      <div class="fin-box">
-        <span class="fin-num">24,3 Meses</span>
-        <span class="fin-label">Recuperación de CAPEX (Utilidad neta $66.875/mes a 176 Ton)</span>
-      </div>
-    </div>
-
-    <div class="alert" style="margin-bottom:0;">
-      <strong>Seguridad Operativa y Continuidad Anual:</strong> Mitigamos la estacionalidad de la cosecha almacenando aceite crudo en tanques de acero inoxidable con atmósfera controlada, estabilizando la base ABA por secado térmico y manteniendo un inventario de seguridad de 90 días en resinas biodegradables.
+  <!-- MÓDULO 3: LA SOLUCIÓN Y VENTAJA COMPETITIVA -->
+  <section id="solucion">
+    <div class="container">
+      <span class="section-tag">La Solución · Economía Circular y Residuo Cero</span>
+      <h2>De desecho agrícola a bioplásticos 100% biodegradables y compostables.</h2>
+      <p class="section-lead">
+        Aprovechamiento integral del fruto: la semilla se convierte en pellets de bioplástico y la pulpa/cáscara en base para alimento animal (ABA), sin competir con la seguridad alimentaria.
+      </p>
     </div>
   </section>
 
-  <div class="bg-alt" id="contacto">
-    <section>
-      <span class="section-tag">Liderazgo en el Origen</span>
-      <h2>Fundador y Dirección General en Sitio</h2>
+  <!-- MÓDULO 4: TAMAÑO DE LA OPORTUNIDAD Y FICHAS TÉCNICAS -->
+  <section id="oportunidad" class="bg-alt">
+    <div class="container">
+      <span class="section-tag">Tamaño de la Oportunidad</span>
+      <h2>Potencial económico estimado en $4.635.925 USD al año en Yaracuy.</h2>
+      <p class="section-lead">
+        Estudios con respaldo de la Fundación CIEPE, el INIA y la UCV validan la conversión del descarte de aguacate en pellets de bioplástico y base para alimento animal.
+      </p>
+    </div>
+  </section>
 
-      <div class="founder-card">
-        <img src="image_d2aec981.jpg" alt="Wilkar Sánchez - Fundador" class="avatar">
-        <div class="founder-info">
-          <h3 style="color:#1b4332;font-size:1.3rem;margin-bottom:4px;">Wilkar Sánchez</h3>
-          <p style="color:#2e7d32;font-weight:700;font-size:0.95rem;margin-bottom:10px;">Promotor Industrial · Pequeño Productor de Aguacate · Especialista en Auditoría de Control de Calidad</p>
-          <p style="color:#1f2937;font-size:0.98rem;">Ubicado en <strong>San Felipe, Estado Yaracuy, Venezuela</strong>. Mi combinación de experiencia técnica en control de calidad industrial y arraigo directo como productor agrícola garantiza el suministro de materia prima en el origen y el rigor técnico para liderar las mesas de calidad con las industrias compradoras.</p>
-        </div>
-      </div>
-
-      <div class="contact-box">
-        <h2>La Solicitud: Busco Cofundadores y Aliados Estratégicos</h2>
-        <p>Busco integrar socios cofundadores e inversores que aporten el canal comercial, auditoría de ingeniería (firmas como Alfa Laval) y validación técnica/comercial en Yaracuy antes de ejecutar la inversión mayor de planta, así como capital semilla para la formalización legal de la empresa.</p>
-        <a href="mailto:greenindustrybiorefineriasvy@://gmail.com" class="btn-email">
-          Escribir a greenindustrybiorefineriasvy@gmail.com
-        </a>
-      </div>
-    </section>
-  </div>
-
-  <footer>
-    <strong>Green Industry Biorrefinerías Residuo Cero</strong> · San Felipe, Estado Yaracuy, Venezuela<br>
-    Iniciativa agroindustrial en fase de idea · Contacto directo: greenindustrybiorefineriasvy@gmail.com
-  </footer>
-
+  <!-- MÓDULO 5: MODELO B2B, HOJA DE RUTA, FUNDADOR Y CONTACTO -->
+  <section id="fundador">
+    <div class="container">
+      <span class="section-tag">Ejecución B2B y Hoja de Ruta</span>
+      <h2>Liderazgo local y contacto con Green Industry Ecoplast.</h2>
+      <p>
+        Iniciativa impulsada en San Felipe, Estado Yaracuy, por Wilkar Sánchez. Para más información o contacto directo, escribir a <a href="mailto:greenindustrybiorefineriasvy@gmail.com">greenindustrybiorefineriasvy@gmail.com</a> o vía WhatsApp al +58 414-5013958.
+      </p>
+    </div>
+  </section>
 </body>
 </html>
